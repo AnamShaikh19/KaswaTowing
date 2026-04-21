@@ -1,0 +1,162 @@
+.services-section {
+  padding: 60px 0 110px;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(255, 80, 90, 0.06), transparent 40%),
+    linear-gradient(180deg, #06070b 0%, #0a0c12 100%);
+}
+
+/* TITLE */
+.services-title {
+  font-size: 56px;
+  line-height: 1.08;
+  letter-spacing: -0.4px;
+}
+
+/* SUBTITLE */
+.services-subtitle {
+  max-width: 720px;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 19px;
+}
+
+/* CARD (MAIN CHANGE) */
+.service-card {
+  height: 100%;
+  padding: 26px 22px;
+  border-radius: 22px;
+  position: relative;
+  overflow: hidden;
+
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01)),
+    linear-gradient(135deg, rgba(12, 16, 28, 0.95), rgba(20, 8, 12, 0.7));
+
+  border: 1px solid rgba(255,255,255,0.06);
+
+  box-shadow:
+    0 12px 30px rgba(0,0,0,0.4);
+
+  transition: all 0.3s ease;
+}
+
+/* SOFT EDGE GLOW */
+.service-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(120deg, transparent, rgba(255,80,90,0.08), transparent);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.service-card:hover::after {
+  opacity: 1;
+}
+
+/* HOVER EFFECT (more subtle, less jumpy) */
+.service-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(255, 90, 100, 0.25);
+}
+
+/* ICON (LESS RED, MORE CLEAN) */
+.service-icon {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 20px;
+  border-radius: 16px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+
+  font-size: 24px;
+}
+
+/* TEXT */
+.service-name {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+
+/* PRICE (more elegant) */
+.service-price {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 5px 12px;
+  border-radius: 999px;
+
+  font-size: 18px;
+  font-weight: 700;
+
+  color: #ff5c6c;
+
+  background: rgba(255, 70, 90, 0.08);
+  border: 1px solid rgba(255, 70, 90, 0.2);
+}
+
+/* TEXT */
+.service-text {
+  color: rgba(255,255,255,0.6);
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+/* ACTION BUTTONS (cleaner look) */
+.service-actions {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  display: flex;
+  gap: 8px;
+}
+
+.service-action-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 15px;
+  color: white;
+  text-decoration: none;
+
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+
+  transition: all 0.25s ease;
+}
+
+/* CALL */
+.service-action-btn.call:hover {
+  background: #ff4d4d;
+  transform: scale(1.08);
+}
+
+/* WHATSAPP */
+.service-action-btn.msg:hover {
+  background: #25D366;
+  transform: scale(1.08);
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .services-title {
+    font-size: 42px;
+  }
+}
+
+@media (max-width: 576px) {
+  .services-title {
+    font-size: 32px;
+  }
+}
