@@ -160,3 +160,34 @@
     font-size: 32px;
   }
 }
+.service-card {
+  position: relative;
+}
+
+.service-actions {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  display: flex;
+  gap: 8px;
+  z-index: 50;
+  pointer-events: auto;
+}
+
+.service-action-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 16px;
+  color: #fff;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  position: relative;
+  z-index: 60;
+  pointer-events: auto;
+  cursor: pointer;
+}

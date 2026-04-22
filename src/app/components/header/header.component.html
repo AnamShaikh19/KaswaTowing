@@ -1,49 +1,63 @@
-<nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar border-bottom border-danger-subtle">
-  <div class="container nav-shell">
+<!-- Navbar Start -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top border-bottom py-1">
+  <div class="container d-flex align-items-center">
 
-    <!-- LEFT: logo -->
-   <a class="navbar-brand brand-wrap" href="#">
-      <div class="logo-box">
-        <img src="/logo.png" alt="Kaswa Towing Logo" class="logo-img">
-      </div>
-      <div class="brand-text-wrap">
-        <span class="brand-text">Kaswa Towing</span>
-      </div>
-    </a>
+    <!-- Logo + Text -->
+    <a class="navbar-brand d-flex align-items-center gap-3 text-warning fw-bold fs-4 animate__animated animate__fadeInLeft " href="#">
+      <img src="/Ai-logo.png" alt="Logo" style="height: 80px;">
 
-    <!-- CENTER: phone -->
-    <a class="navbar-phone" href="tel:+19362514073">
-      936-251-4073
-    </a>
+      <span class="d-none d-md-inline text-white">Kaswa Towing</span>
+      <span class="d-inline d-md-none text-white">Kaswa Towing</span>    </a>
+  <!-- Desktop only: center number -->
+   
 
-    <!-- RIGHT: hamburger -->
-    <button class="navbar-toggler custom-toggler"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#mainNavbar"
-            aria-controls="mainNavbar"
-            aria-expanded="false"
-            aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
+    <!-- Mobile / tablet right side controls -->
+    <!-- Desktop only: center number -->
+    <div class="position-absolute top-50 start-50 d-none d-lg-block"
+         style="transform: translate(-60%, -50%);">
+      <a href="tel:+19362514073" class="text-white fw-bold text-decoration-none fs-5">
+        936-251-4073
+      </a>
+    </div>
 
-  </div>
+    <!-- Mobile right side -->
+    <div class="d-flex align-items-center ms-auto gap-2 d-lg-none">
+      <a href="tel:+19362514073" class="text-white text-decoration-none fs-5">
+        📞
+      </a>
 
-  <!-- DESKTOP + MOBILE MENU -->
-  <div class="collapse navbar-collapse custom-collapse" id="mainNavbar">
-    <div class="container">
-      <ul class="navbar-nav ms-auto desktop-menu">
+      <button class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#mainNavbar"
+              aria-controls="mainNavbar"
+              aria-expanded="false"
+              aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </div>
+
+    <!-- Menu Items (including mobile dropdown) -->
+    <div class="collapse navbar-collapse justify-content-end" id="mainNavbar">
+      <ul class="navbar-nav ms-auto text-uppercase fw-semibold"  style="margin-left: auto; margin-right: 40px;">
+
+
         <li class="nav-item">
-          <a class="nav-link" href="#quote">Get Route</a>
+          <a class="nav-link text-white" href="#quote">Get Route</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#services">Services</a>
         </li>
 
+
+
         <li class="nav-item">
-          <a class="nav-link" href="#services">Services</a>
+    <a class="nav-link text-white" href="#contact">Contact</a>
         </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#contact">Contact</a>
-        </li>
+
       </ul>
     </div>
+
   </div>
 </nav>
+<!-- Navbar End -->
