@@ -22,5 +22,5 @@ import { FormsModule } from '@angular/forms';
   styleUrl: './app.component.css'
 })
 export class AppComponent {
-  title = 'frontend';
+  title = 'Kaswa Towing Houston | 24/7 Roadside Assistance';
 }
