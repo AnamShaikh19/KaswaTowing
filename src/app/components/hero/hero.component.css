@@ -18,6 +18,7 @@
   height: 560px;
   object-fit: cover;
   object-position: center center;
+  object-position: center center;
   display: block;
 }
 
@@ -149,6 +150,6 @@
 
   .hero-actions {
     bottom: 35px;
-    bottom: 60px; 
+    bottom: 60px;
   }
 }
