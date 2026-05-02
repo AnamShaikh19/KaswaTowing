@@ -12,14 +12,13 @@
   letter-spacing: -0.4px;
 }
 
-/* SUBTITLE */
 .services-subtitle {
   max-width: 720px;
   color: rgba(255, 255, 255, 0.65);
   font-size: 19px;
 }
 
-/* CARD (MAIN CHANGE) */
+/* CARD */
 .service-card {
   height: 100%;
   padding: 26px 22px;
@@ -32,14 +31,10 @@
     linear-gradient(135deg, rgba(12, 16, 28, 0.95), rgba(20, 8, 12, 0.7));
 
   border: 1px solid rgba(255,255,255,0.06);
-
-  box-shadow:
-    0 12px 30px rgba(0,0,0,0.4);
-
+  box-shadow: 0 12px 30px rgba(0,0,0,0.4);
   transition: all 0.3s ease;
 }
 
-/* SOFT EDGE GLOW */
 .service-card::after {
   content: "";
   position: absolute;
@@ -48,19 +43,94 @@
   background: linear-gradient(120deg, transparent, rgba(255,80,90,0.08), transparent);
   opacity: 0;
   transition: opacity 0.3s;
+  pointer-events: none;
 }
 
 .service-card:hover::after {
   opacity: 1;
 }
 
-/* HOVER EFFECT (more subtle, less jumpy) */
 .service-card:hover {
   transform: translateY(-6px);
   border-color: rgba(255, 90, 100, 0.25);
 }
 
-/* ICON (LESS RED, MORE CLEAN) */
+/* TOP IMAGE */
+.service-top-img {
+  width: 100%;
+  height: 180px;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  position: relative;
+
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+}
+
+.service-top-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ACTION BUTTONS ON IMAGE */
+.service-actions {
+  position: absolute;
+  top: 42px;
+  right: 34px;
+  display: flex;
+  gap: 10px;
+  z-index: 100;
+  pointer-events: auto;
+}
+
+.service-action-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  text-decoration: none;
+  font-size: 16px;
+  color: #fff;
+
+  backdrop-filter: blur(8px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.35);
+
+  position: relative;
+  z-index: 120;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* CALL DARK RED */
+.service-action-btn.call {
+  background: rgba(150, 25, 35, 0.92);
+  border: 1px solid rgba(255, 90, 100, 0.45);
+}
+
+/* MESSAGE DARK GREEN */
+.service-action-btn.msg {
+  background: rgba(18, 105, 65, 0.92);
+  border: 1px solid rgba(37, 211, 102, 0.45);
+}
+
+.service-action-btn.call:hover {
+  background: #ff4d5a;
+  transform: scale(1.08);
+}
+
+.service-action-btn.msg:hover {
+  background: #25D366;
+  transform: scale(1.08);
+}
+
+/* SMALL ICON BOX */
 .service-icon {
   width: 60px;
   height: 60px;
@@ -81,11 +151,11 @@
 .service-name {
   font-size: 26px;
   font-weight: 700;
+  margin-top: 6px;
   margin-bottom: 8px;
   color: #ffffff;
 }
 
-/* PRICE (more elegant) */
 .service-price {
   display: inline-block;
   margin-bottom: 12px;
@@ -96,56 +166,14 @@
   font-weight: 700;
 
   color: #ff5c6c;
-
   background: rgba(255, 70, 90, 0.08);
   border: 1px solid rgba(255, 70, 90, 0.2);
 }
 
-/* TEXT */
 .service-text {
   color: rgba(255,255,255,0.6);
   font-size: 16px;
   line-height: 1.55;
-}
-
-/* ACTION BUTTONS (cleaner look) */
-.service-actions {
-  position: absolute;
-  top: 14px;
-  right: 14px;
-  display: flex;
-  gap: 8px;
-}
-
-.service-action-btn {
-  width: 34px;
-  height: 34px;
-  border-radius: 10px;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  font-size: 15px;
-  color: white;
-  text-decoration: none;
-
-  background: rgba(255,255,255,0.06);
-  border: 1px solid rgba(255,255,255,0.1);
-
-  transition: all 0.25s ease;
-}
-
-/* CALL */
-.service-action-btn.call:hover {
-  background: #ff4d4d;
-  transform: scale(1.08);
-}
-
-/* WHATSAPP */
-.service-action-btn.msg:hover {
-  background: #25D366;
-  transform: scale(1.08);
 }
 
 /* RESPONSIVE */
@@ -159,35 +187,13 @@
   .services-title {
     font-size: 32px;
   }
-}
-.service-card {
-  position: relative;
-}
 
-.service-actions {
-  position: absolute;
-  top: 16px;
-  right: 16px;
-  display: flex;
-  gap: 8px;
-  z-index: 50;
-  pointer-events: auto;
-}
+  .service-top-img {
+    height: 165px;
+  }
 
-.service-action-btn {
-  width: 38px;
-  height: 38px;
-  border-radius: 10px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  text-decoration: none;
-  font-size: 16px;
-  color: #fff;
-  background: rgba(255,255,255,0.08);
-  border: 1px solid rgba(255,255,255,0.15);
-  position: relative;
-  z-index: 60;
-  pointer-events: auto;
-  cursor: pointer;
+  .service-actions {
+    top: 34px;
+    right: 28px;
+  }
 }
