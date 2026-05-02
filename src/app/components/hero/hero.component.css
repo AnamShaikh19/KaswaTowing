@@ -1,178 +1,154 @@
-.hero-slider-section {
-  position: relative;
+.hero-split-section {
   width: 100%;
-  height: 100vh;
-  overflow: hidden;
+  background: #050507;
+  padding-top: 104px; /* header height */
 }
 
-/* smooth slide */
-.carousel-item {
-  transition: transform 0.6s ease-in-out;
+/* dono side same height */
+#heroImageCarousel,
+#heroImageCarousel .carousel-inner,
+#heroImageCarousel .carousel-item,
+.hero-text-box {
+  height: 560px;
 }
 
-#heroCarousel,
-.carousel-inner,
-.carousel-item {
-  height: 100vh;
-}
-
-/* image */
+/* image box ke andar properly fit */
 .hero-slide-img {
   width: 100%;
-  height: 100%;
+  height: 560px;
   object-fit: cover;
-  object-position: center;
+  object-position: center center;
   display: block;
 }
 
-/* very light overlay (optional but helpful) */
-.hero-dark-overlay {
-  position: absolute;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.22); /* very subtle */
-  z-index: 2;
-}
-
-/* TEXT (no box) */
-.hero-slide-text {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -60%);
-  text-align: center;
-  z-index: 3;
+/* right text box */
+.hero-text-box {
+  min-height: unset;
+  background: linear-gradient(135deg, #050507, #12080c);
   color: white;
-  width: 90%;
-
-  animation: fadeUp 0.8s ease;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-/* animation */
-@keyframes fadeUp {
-  from {
-    opacity: 0;
-    transform: translate(-50%, -40%);
-  }
-  to {
-    opacity: 1;
-    transform: translate(-50%, -60%);
-  }
+.hero-text-content {
+  text-align: center;
+  padding: 40px 45px 120px;
+   transform: translateY(-45px); /* 👈 text upar */
 }
 
-/* HEADING */
-.hero-slide-heading {
-  font-size: 52px;
-  font-weight: 800;
-  margin-bottom: 12px;
-  color: #fff;
-
-  /* clean readable shadow */
-  text-shadow:
-    0 2px 6px rgba(0,0,0,0.7),
-    0 6px 18px rgba(0,0,0,0.5);
+.hero-text-content h1 {
+  font-size: 46px;
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 18px;
 }
 
-/* SUB TEXT */
-.hero-sub-text {
-  max-width: 850px;
-  margin: 0 auto 28px;
-  font-size: 22px;
-  font-weight: 500;
-  line-height: 1.5;
-
-  color: rgba(255,255,255,0.92);
-
-   /* 👇 MAIN FIX */
-  text-shadow:
-    0 2px 4px rgba(0,0,0,0.9),
-    0 6px 14px rgba(0,0,0,0.7);
+.hero-text-content span {
+  color: #e63946;
 }
 
-/* BUTTONS POSITION */
-.hero-center-content {
+.hero-text-content p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: rgba(255,255,255,0.8);
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.hero-actions {
   position: absolute;
-  bottom: 8%;
+  bottom: 85px;
   left: 50%;
   transform: translateX(-50%);
-  z-index: 4;
-}
-
-.hero-action-buttons {
   display: flex;
-  justify-content: center;
   gap: 16px;
   flex-wrap: wrap;
+  justify-content: center;
+  width: 90%;
+   row-gap: 26px;
+}
+/* CALL BUTTON (top) */
+.hero-call {
+  width: 100%;
+  max-width: 360px;
+  text-align: center;
+  background: linear-gradient(135deg, #ff4d5a, #e63946);
+  padding: 16px;
+  border-radius: 14px;
+  color: white;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 10px 30px rgba(230,57,70,0.4);
+  margin-bottom: 20px;
+  margin-top: -10px;
 }
 
-/* CALL BUTTON */
-.hero-call-btn {
-  background: linear-gradient(135deg, #ff4d4d, #cc0033);
+/* BOTTOM BUTTONS ROW */
+.hero-bottom-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 28px;              /* 👈 yahi gap control karega */
+  width: 100%;
+  max-width: 430px;
+}
+
+/* BUTTONS */
+.hero-btn {
+  flex: 1;                /* 👈 equal width buttons */
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
   color: white;
-  padding: 14px 30px;
-  font-size: 18px;
+  text-decoration: none;
   font-weight: 700;
-  border-radius: 12px;
-  border: none;
-  box-shadow: 0 8px 20px rgba(255, 60, 80, 0.3);
-  transition: all 0.2s ease;
 }
 
-.hero-call-btn:hover {
-  transform: translateY(-2px);
+/* MESSAGE */
+.msg-btn {
+  background: rgba(255,255,255,0.1);
+    margin-right: 22px !important;
+
 }
 
-/* OUTLINE BUTTONS */
-.hero-outline-btn {
-  background: rgba(255, 255, 255, 0.06);
-  color: white;
-  padding: 14px 30px;
-  font-size: 18px;
-  font-weight: 600;
-  border-radius: 12px;
-  border: 1px solid rgba(255, 255, 255, 0.5);
-  transition: all 0.2s ease;
+/* WHATSAPP */
+.whatsapp-btn {
+  background: #25D366;
 }
 
-.hero-outline-btn:hover {
-  background: rgba(255, 255, 255, 0.14);
-}
-
-/* arrows */
-.custom-arrow {
-  z-index: 5;
-  width: 8%;
-}
-
-.carousel-control-prev-icon,
-.carousel-control-next-icon {
-  width: 3rem;
-  height: 3rem;
-  filter: drop-shadow(0 0 10px rgba(0,0,0,0.5));
-}
-
-/* responsive */
-@media (max-width: 992px) {
-  .hero-slide-heading {
-    font-size: 40px;
+/* mobile */
+@media (max-width: 991.98px) {
+  .hero-split-section {
+    padding-top: 82px;
   }
 
-  .hero-sub-text {
-    font-size: 18px;
-  }
-}
-
-@media (max-width: 576px) {
-  .hero-slide-heading {
-    font-size: 30px;
+  #heroImageCarousel,
+  #heroImageCarousel .carousel-inner,
+  #heroImageCarousel .carousel-item,
+  .hero-slide-img {
+    height: 330px;
   }
 
-  .hero-sub-text {
-    font-size: 15px;
+  .hero-text-box {
+    height: 420px;
   }
 
-  .hero-call-btn,
-  .hero-outline-btn {
-    font-size: 14px;
-    padding: 10px 18px;
+  .hero-text-content {
+    padding: 35px 24px 130px;
+    transform: translateY(-25px);
+  }
+
+  .hero-text-content h1 {
+    font-size: 32px;
+  }
+
+  .hero-text-content p {
+    font-size: 16px;
+  }
+
+  .hero-actions {
+    bottom: 35px;
+    bottom: 60px; 
   }
 }

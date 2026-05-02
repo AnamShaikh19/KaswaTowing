@@ -41,7 +41,7 @@ export class CoverageComponent implements AfterViewInit {
     }).addTo(this.map);
 
     const marker = L.marker([porterLat, porterLng]).addTo(this.map);
-    marker.bindPopup('<b>Polaris Towing</b><br>Porter, TX 77365').openPopup();
+    marker.bindPopup('<b>Kaswa Towing</b><br>Humble, Tx 77338').openPopup();
 
     L.circle([porterLat, porterLng], {
       radius: 25000,

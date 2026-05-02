@@ -1,8 +1,10 @@
-<app-header></app-header>
-<app-hero></app-hero>
-<app-quote-form></app-quote-form>
-<app-coverage></app-coverage>
+@if (router.url === '/') {
+  <app-header></app-header>
+  <app-hero></app-hero>
+  <app-quote-form></app-quote-form>
+  <app-coverage></app-coverage>
+  <app-services></app-services>
+  <app-footer></app-footer>
+}
 
-<app-services></app-services>
-
-<app-footer></app-footer>
+<router-outlet></router-outlet>
