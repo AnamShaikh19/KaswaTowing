@@ -11,7 +11,7 @@ import { FormsModule } from '@angular/forms';
 
 @Component({
   selector: 'app-root',
-  imports: [FormsModule,
+  imports: [FormsModule,RouterOutlet,
     HeaderComponent,
     HeroComponent,
     QuoteFormComponent,
