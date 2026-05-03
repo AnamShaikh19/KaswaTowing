@@ -2,7 +2,7 @@
   padding: 60px 0 110px;
   background:
     radial-gradient(circle at 50% 0%, rgba(255, 80, 90, 0.06), transparent 40%),
-    linear-gradient(180deg, #06070b 0%, #0a0c12 100%);
+    linear-gradient(180deg,  #3f247f 0%, #9b0944 60%, #14145e 100%);
 }
 
 /* TITLE */
@@ -27,7 +27,7 @@
   overflow: hidden;
 
   background:
-    linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01)),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255,255,255,0.01)),
     linear-gradient(135deg, rgba(12, 16, 28, 0.95), rgba(20, 8, 12, 0.7));
 
   border: 1px solid rgba(255,255,255,0.06);

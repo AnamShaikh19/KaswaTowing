@@ -2,7 +2,7 @@
   padding: 40px 0 70px;
   background:
     radial-gradient(circle at 50% 0%, rgba(80, 120, 255, 0.08), transparent 35%),
-    linear-gradient(180deg, #06080d 0%, #0b0f18 60%, #06070b 100%);
+    linear-gradient(180deg, #3f247f 0%, #9b0944 60%, #14145e 100%);
   position: relative;
   overflow: hidden;
 }

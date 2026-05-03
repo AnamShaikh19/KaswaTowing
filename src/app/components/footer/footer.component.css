@@ -6,7 +6,7 @@
   background:
     radial-gradient(circle at top left, rgba(120, 160, 255, 0.08), transparent 35%),
     radial-gradient(circle at bottom right, rgba(255, 70, 90, 0.06), transparent 30%),
-    linear-gradient(180deg, #040509 0%, #0a0f18 100%);
+    linear-gradient(180deg,  #3f247f 0%, #50162d 60%, #14145e 100%);
 
   border-top: 1px solid rgba(255,255,255,0.08);
 }
