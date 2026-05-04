@@ -10,6 +10,16 @@ import { SplendoraComponent } from './service-area-page/splendora/splendora.comp
 import { ClevelandComponent } from './service-area-page/cleveland/cleveland.component';
 import { DaytonComponent } from './service-area-page/dayton/dayton.component';
 import { ThewoodlandComponent } from './service-area-page/thewoodland/thewoodland.component';
+import { ThewoodlandserviceComponent } from './service-area-page/thewoodlandservice/thewoodlandservice.component';
+import { HumbleserviceComponent } from './service-area-page/humbleservice/humbleservice.component';
+import { DaytonserviceComponent } from './service-area-page/daytonservice/daytonservice.component';
+import { ClevelandserviceComponent } from './service-area-page/clevelandservice/clevelandservice.component';
+import { SplendoraserviceComponent } from './service-area-page/splendoraservice/splendoraservice.component';
+import { HuffmanserviceComponent } from './service-area-page/huffmanservice/huffmanservice.component';
+import { SpringserviceComponent } from './service-area-page/springservice/springservice.component';
+import { PorterserviceComponent } from './service-area-page/porterservice/porterservice.component';
+import { KingwoodserviceComponent } from './service-area-page/kingwoodservice/kingwoodservice.component';
+import { AtascocitaserviceComponent } from './service-area-page/atascocitaservice/atascocitaservice.component';
 
 export const routes: Routes = [
   { path: 'humble', component: HumbleComponent },
@@ -22,4 +32,18 @@ export const routes: Routes = [
   { path: 'cleveland', component: ClevelandComponent },
   { path: 'dayton', component: DaytonComponent },
   { path: 'thewoodland', component: ThewoodlandComponent },
+  { path: 'thewoodlandservice', component: ThewoodlandserviceComponent },
+  { path: 'humbleservice ', component: HumbleserviceComponent },
+  { path: 'huffmanservice ', component: HuffmanserviceComponent },
+  { path: 'daytonservice   ', component: DaytonserviceComponent },
+  { path: 'clevelandservice ', component: ClevelandserviceComponent },
+  { path: 'splendoraservice  ', component: SplendoraserviceComponent },
+  { path: 'springservice  ', component: SpringserviceComponent },
+  { path: 'porterservice  ', component: PorterserviceComponent },
+  { path: 'kingwoodservice  ', component: KingwoodserviceComponent },
+  { path: 'atascocitaservice  ', component: AtascocitaserviceComponent },
+
+
+
+
 ];
