@@ -1,11 +1,12 @@
 import { AfterViewInit, Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import * as L from 'leaflet';
+import { Router, RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-coverage',
   standalone: true,
-  imports: [CommonModule],
+  imports: [CommonModule, RouterLink],
   templateUrl: './coverage.component.html',
   styleUrl: './coverage.component.css'
 })

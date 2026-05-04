@@ -1,3 +1,6 @@
 .navbar-nav .nav-link:hover {
   color: #ffb347 !important;
 }
+.red-icon {
+  color: #8b0000; /* dark red */
+}
