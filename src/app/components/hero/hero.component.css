@@ -128,7 +128,9 @@
   #heroImageCarousel .carousel-inner,
   #heroImageCarousel .carousel-item,
   .hero-slide-img {
-    height: 330px;
+    margin-top: 6px;
+     height: auto;            /* IMPORTANT */
+  object-fit: contain;
   }
 
   .hero-text-box {

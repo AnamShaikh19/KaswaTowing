@@ -58,7 +58,8 @@
 /* TOP IMAGE */
 .service-top-img {
   width: 100%;
-  height: 180px;
+  height: auto;            /* IMPORTANT */
+  object-fit: contain;
   border-radius: 16px;
   overflow: hidden;
   margin-bottom: 20px;
@@ -189,7 +190,8 @@
   }
 
   .service-top-img {
-    height: 165px;
+    height: auto;            /* IMPORTANT */
+  object-fit: contain;
   }
 
   .service-actions {
