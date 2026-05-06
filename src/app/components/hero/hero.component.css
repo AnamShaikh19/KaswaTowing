@@ -1,7 +1,7 @@
 .hero-split-section {
   width: 100%;
   background: #101039;
-  padding-top: 104px; /* header height */
+  padding-top: 0px; /* header height */
 }
 
 /* dono side same height */
@@ -128,9 +128,9 @@
   #heroImageCarousel .carousel-inner,
   #heroImageCarousel .carousel-item,
   .hero-slide-img {
-    margin-top: 6px;
-     height: auto;            /* IMPORTANT */
-  object-fit: contain;
+    margin-top: 2px;
+    height: auto;            /* IMPORTANT */
+    object-fit: contain;
   }
 
   .hero-text-box {
